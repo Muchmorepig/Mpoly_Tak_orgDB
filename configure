@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+db=inst/extdata/org.Mp.tak.sqlite
+mkdir -p inst/extdata
+tar -xOzf tools/org.Mp.tak.db-7.1.2.tar.gz org.Mp.tak.db/$db > "$db.tmp"
+mv "$db.tmp" "$db"

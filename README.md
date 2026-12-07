@@ -10,11 +10,13 @@
 if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
 BiocManager::install(c("AnnotationDbi", "clusterProfiler"))
 install.packages(
-    "https://raw.githubusercontent.com/Muchmorepig/Mpoly_Tak_orgDB/main/org.Mp.tak.db_7.1.2.tar.gz",
+    "https://raw.githubusercontent.com/Muchmorepig/Mpoly_Tak_orgDB/main/tools/org.Mp.tak.db-7.1.2.tar.gz",
     repos = NULL, type = "source"
 )
 library(org.Mp.tak.db)
 ```
+
+安装好上述 Bioconductor 依赖后，也可以用 `remotes::install_github("Muchmorepig/Mpoly_Tak_orgDB")` 从源码安装。源码安装会从仓库随附的安装包提取同一份 SQLite 数据库。
 
 ## 查询注释和运行 GO 富集
 

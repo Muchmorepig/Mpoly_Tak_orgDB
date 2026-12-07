@@ -1,0 +1,17 @@
+Package: org.Mp.tak.db
+Title: Marchantia polymorpha MpTak v7.1r2 Standard Genome Annotation
+Description: Gene and transcript identifiers and Gene Ontology
+        annotations from the MpTak v7.1r2 standard reference. The
+        central key GID is the MpTak gene identifier. GOALL includes
+        ancestor terms for enrichment.
+Version: 7.1.2
+Author: Local build from MpTak annotation
+Maintainer: Local build <noreply@example.org>
+Depends: R (>= 2.7.0), methods, AnnotationDbi (>= 1.68.0)
+Suggests: DBI, annotate, RUnit
+License: Artistic-2.0
+organism: Marchantia polymorpha
+species: Marchantia polymorpha
+biocViews: OrgDb, AnnotationData
+NeedsCompilation: no
+Packaged: 2026-12-07 13:03:05 UTC; wmc_wanglab
