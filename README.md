@@ -1,5 +1,5 @@
 # org.Mp.tak.db
-
+info from: https://marchantia.info/
 **org.Mp.tak.db 7.1.2** 为地钱（*Marchantia polymorpha*）MpTak v7.1r2 标准参考基因组提供可用于 `clusterProfiler::enrichGO()` 的 OrgDb。主键 `GID` 使用 `Mp2g17310` 这样的基因 ID。数据库收录 18,265 个基因，其中 10,348 个有直接 GO 注释，共 39,199 对基因–GO 关联。
 
 ## 安装
